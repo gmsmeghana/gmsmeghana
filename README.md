@@ -53,12 +53,5 @@ Cybersecurity professional with hands-on experience in SOC operations, incident 
 **Intrusion Detection System Using Deep Reinforcement Learning** — IEEE, 2023  
 [View on IEEE Xplore](https://ieeexplore.ieee.org/document/10250556)
 
----
 
-## 📊 GitHub Stats
 
-![Monica's GitHub Stats](https://github-readme-stats.vercel.app/api?username=gmsmeghana&show_icons=true&theme=dark&hide_border=true)
-
----
-
-*Open to SOC Analyst, Security Analyst, and related cybersecurity roles. OPT available — no sponsorship required for 3 years.*
