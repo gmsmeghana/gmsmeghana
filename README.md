@@ -1,7 +1,7 @@
 # Hi, I'm Monica Sai Meghana Ghanta 👋
 
 🔐 **Security Analyst** | SOC Operations • Threat Hunting • Vulnerability Management • Cloud Security  
-📍 Denton, TX | OPT Available  
+📍 Denton, TX  
 📄 [LinkedIn](https://linkedin.com/in/gmsmeghana28) | 📧 monicasaimeghana02@gmail.com
 
 ---
